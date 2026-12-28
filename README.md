@@ -170,7 +170,3 @@ Manual UI checklist: signup validation messages, login for all three roles and r
 - **Public signup only creates normal users.** The role is ignored if sent in the request. There is no public admin registration.
 - **The role is checked in the database on every request**, not only inside the token.
 - **Passwords:** the 8-16 character rule (one uppercase, one special character) is enforced on signup, admin-created users and password change.
-
-# store-rating-platform
-"A full-stack store rating platform project."
-
