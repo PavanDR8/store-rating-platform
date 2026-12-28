@@ -57,7 +57,7 @@ Check versions in a terminal: `node -v`, `npm -v`, `git --version`, `psql --vers
 ## Installation
 
 ```bash
-git clone <your-repo-url> rollex
+git clone https://github.com/PavanDR8/store-rating-platform.git rollex
 cd rollex
 npm run install:all
 ```
